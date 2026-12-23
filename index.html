@@ -48,7 +48,7 @@
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 
 <!-- ============ HEADER ============ -->
-<header class="header" id="topo">
+<header class="header">
   <div class="wrap header__in">
     <a href="#topo" class="header__logo" aria-label="Adhero Colas, início">
       <img src="assets/logo-adhero.svg" alt="Adhero" width="150" height="38">
@@ -69,7 +69,7 @@
 <main id="conteudo">
 
 <!-- ============ HERO ============ -->
-<section class="hero">
+<section class="hero" id="topo">
   <div class="hero__stripes" aria-hidden="true"></div>
   <div class="wrap hero__grid">
     <div class="hero__copy">
@@ -365,9 +365,34 @@
 </footer>
 
 <!-- WhatsApp flutuante -->
-<a href="https://wa.me/5521980532299" class="wa-float" data-wa="Olá, Vagner! Vim pelo site e quero saber mais sobre a Adhero." aria-label="Fale com o Vagner pelo WhatsApp">
-  <svg aria-hidden="true"><use href="#i-wa"/></svg>
-</a>
+<div class="wa-widget" id="wa-widget">
+  <div class="wa-panel" id="wa-panel" role="dialog" aria-modal="false" aria-labelledby="wa-panel-title">
+    <div class="wa-panel__head">
+      <span class="wa-panel__icon"><svg aria-hidden="true"><use href="#i-wa"/></svg></span>
+      <div>
+        <strong id="wa-panel-title">Fale comigo</strong>
+        <span>Estou aqui para te ajudar!</span>
+      </div>
+    </div>
+    <div class="wa-panel__body">
+      <p class="wa-panel__note">Respondo assim que possível :)</p>
+      <a class="wa-contact" href="https://wa.me/5521980532299" data-wa="Olá, Vagner! Vim pelo site e quero saber mais sobre a Adhero.">
+        <span class="wa-contact__avatar" aria-hidden="true">V<i></i></span>
+        <span class="wa-contact__info"><strong>Vagner</strong><span>Atendimento Adhero Colas</span></span>
+        <span class="wa-contact__send" aria-hidden="true"><svg><use href="#i-send"/></svg></span>
+        <span class="sr-only">Abrir conversa com o Vagner no WhatsApp</span>
+      </a>
+    </div>
+  </div>
+  <a class="wa-bubble" href="https://wa.me/5521980532299" data-wa-toggle>
+    <strong>Posso te ajudar?</strong>
+    <span class="wa-bubble__status">Estou online</span>
+  </a>
+  <a class="wa-fab" href="https://wa.me/5521980532299" data-wa-toggle aria-controls="wa-panel" aria-expanded="false" aria-label="Fale com o Vagner pelo WhatsApp">
+    <svg class="wa-fab__wa" aria-hidden="true"><use href="#i-wa"/></svg>
+    <svg class="wa-fab__x" aria-hidden="true"><use href="#i-close"/></svg>
+  </a>
+</div>
 
 <!-- ============ ÍCONES ============ -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -380,6 +405,8 @@
   <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="13" r="8.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M12 8.5V13l3 2M9.5 2.5h5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
   <symbol id="i-trowel" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"><path d="M3 20.5 12.5 11l5 5-9.5 4.5Z"/><path d="M3 20.5h2M6 19.6h1.8M9 18.2h1.6"/><path d="m14.5 13 2.6-2.6a2 2 0 0 0 0-2.8l-.4-.4 3.6-3.6"/></g></symbol>
   <symbol id="i-doc" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"><path d="M14 2.5H6.5A1.5 1.5 0 0 0 5 4v16a1.5 1.5 0 0 0 1.5 1.5h11A1.5 1.5 0 0 0 19 20V7.5l-5-5Z"/><path d="M14 2.5v5h5M8.5 13h7M8.5 17h5"/></g></symbol>
+  <symbol id="i-send" viewBox="0 0 24 24"><path fill="currentColor" d="M3.4 20.4 21 12 3.4 3.6l-.01 6.53L15 12 3.39 13.87Z"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></symbol>
 </svg>
 
 <script src="script.js"></script>
