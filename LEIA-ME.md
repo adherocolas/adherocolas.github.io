@@ -27,3 +27,12 @@ Landing page de uma página, com a estrutura do site de referência (formulanima
 - Azul para texto sobre fundo claro `#0077B6`, usado onde o azul da marca não teria contraste suficiente para leitura
 - Preto `#0B0F14`
 - Fonte: Barlow (Google Fonts), em itálico extra-negrito nos títulos, no estilo do rótulo
+
+## Publicação (GitHub Pages + Cloudflare)
+
+- Repositório: `adherocolas/adherocolas.github.io` (público), branch `main`, pasta raiz.
+- O arquivo `CNAME` diz ao GitHub Pages que o domínio é `adherocolas.com.br`. `.nojekyll` faz o GitHub servir os arquivos como estão.
+- DNS na Cloudflare (proxy **desligado**, nuvem cinza, até o HTTPS do GitHub ficar ativo):
+  - `A` `@` → `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
+  - `CNAME` `www` → `adherocolas.github.io`
+- Para atualizar o site: edite os arquivos, faça commit e `git push`. O GitHub publica em cerca de 1 minuto.
