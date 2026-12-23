@@ -36,3 +36,9 @@ Landing page de uma página, com a estrutura do site de referência (formulanima
   - `A` `@` → `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
   - `CNAME` `www` → `adherocolas.github.io`
 - Para atualizar o site: edite os arquivos, faça commit e `git push`. O GitHub publica em cerca de 1 minuto.
+
+## Pixel da Meta e Google Ads
+
+- IDs ficam no topo de `rastreamento.js`: `META_PIXEL_ID`, `GOOGLE_ADS_ID` (AW-…) e `GOOGLE_ADS_LABEL_WHATSAPP`.
+- Com o ID vazio, nada é carregado.
+- Eventos: clique que abre o WhatsApp → Meta `Contact` + conversão do Google Ads; clique no e-mail → Meta `Contact`; clique no Instagram → Meta `CliqueInstagram`.
