@@ -2,7 +2,7 @@
    RASTREAMENTO DE ANÚNCIOS: Pixel da Meta e Google Ads
    Preencha os IDs abaixo. Enquanto estiverem vazios, nada é carregado.
    ========================================================= */
-const META_PIXEL_ID = '';        // ex.: '123456789012345' (Gerenciador de Eventos da Meta)
+const META_PIXEL_ID = '1538596121667584';        // ex.: '123456789012345' (Gerenciador de Eventos da Meta)
 const GOOGLE_ADS_ID = '';        // ex.: 'AW-123456789' (Google Ads > Metas > Conversões)
 const GOOGLE_ADS_LABEL_WHATSAPP = ''; // rótulo da conversão "Clique no WhatsApp", ex.: 'AbCdEfGhIjKlMn'
 
