@@ -4,7 +4,7 @@
    Enquanto estiver vazio, os botões abrem um e-mail.
    ========================================================= */
 const WHATSAPP = '5521980532299'; // Vagner · (21) 98053-2299
-const EMAIL = 'adhero.colas@gmail.com';
+const EMAIL = 'contato@adherocolas.com.br';
 
 /* Monta os links de contato a partir do atributo data-wa (mensagem pronta) */
 document.querySelectorAll('[data-wa]').forEach((el) => {
